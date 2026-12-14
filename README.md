@@ -1,5 +1,7 @@
 # Social Media Video Downloader
 
+> **Superseded.** This is the original v1 Next.js client. It is no longer maintained and has been replaced by [Vidyoza](https://github.com/fabwaseem/vidyoza), a complete rewrite with its own download engine, web app and desktop app. For a self-hostable API see [Snagbox](https://github.com/fabwaseem/snagbox).
+
 A modern web application built with Next.js that allows you to download videos from various social media platforms in different qualities. This is the frontend client that works in conjunction with the [Social Media Video Downloader API](https://github.com/fabwaseem/social-media-video-downloader-api).
 
 ## Features
@@ -106,7 +108,9 @@ Contributions are welcome! Please feel free to submit a Pull Request.
 
 ## License
 
-This project is licensed under the MIT License - see the LICENSE file for details.
+This project is licensed under the MIT License. See [LICENSE](LICENSE).
+
+Built by [Waseem Anjum](https://fabwaseem.com).
 
 ## Backend API
 
